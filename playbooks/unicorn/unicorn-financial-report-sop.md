@@ -394,7 +394,7 @@ Important:
 
 - Visual quantity can follow prior articles, but visual content must be company-specific.
 - Do not copy the previous company's visual metaphor, color logic, or business network structure when the new company's business model is different.
-- Separate the job of each image: title cover sells the thesis, opening brand image makes the company concrete, business-network image explains how the system works, and competitor image clarifies market position.
+- Separate the job of each image: title cover establishes company identity through its official logo, opening brand image makes the company concrete, business-network image explains how the system works, and competitor image clarifies market position.
 - If an opening brand image and business-network image feel similar, simplify the opening image around the real logo/product surface and keep the network logic in the later infographic.
 - Keep rejected visual directions in a clearly named `rejected-<reason>/` folder when they teach a reusable lesson, such as `rejected-rappi-like/`.
 - Keep public-source brand and product assets in `images/source/` when they are used to build a brand-opening image.
@@ -409,6 +409,17 @@ Important:
 - Use generated visuals for concepts, systems, and symbolic model comparisons; use real images for real people.
 - Prefer object-based infographics without embedded text. Put labels and explanation in the article caption where they are editable and accurate.
 - For mobile infographics, avoid small table text. Use stacked cards, large symbolic panels, or horizontal layouts that do not consume an entire phone screen with one tall image.
+
+### 7.1 Unicorn title covers: company logo as the main visual
+
+Effective 2026-09-30, at the author's explicit direction. This is a unicorn-column cover rule, not a rule for other columns or body images.
+
+- Use the subject company's authentic official logo as the dominant visual on unicorn title covers. Make the company recognizable at thumbnail size; do not substitute a small exhibition photo, product model, founder portrait, stock space imagery, or an abstract illustration as the cover's main visual unless the author explicitly requests an exception.
+- Obtain the logo from the company's official brand assets, official website, or a verifiable official partner announcement. Keep the original file and its source URL in the article package. If a credible logo is unavailable, flag the missing asset instead of inventing or redrawing one.
+- Preserve the logo's proportions, letterforms, brand colors, and clear space. Use an authorized color variant when available; do not stretch, distort, recolor, or AI-regenerate the mark. Original lettering within the logo is a brand asset: preserve it rather than inserting translations into the mark; explain the company name outside it when necessary.
+- Keep the layout restrained and logo-led, with a clean background and sufficient contrast. Follow the shared two-level cover text rule: column label plus company identity. If the logo lockup already contains the company name, do not repeat it as another large heading. Do not add valuation, financing, slogans, or a duplicate article headline.
+- Deliver both approximately 2.35:1 and 1:1 covers. Keep the complete logo and essential label inside the central square safe area of the wide cover, and inspect both exports at mobile thumbnail size for legibility, whitespace, sharpness, and clipping.
+- Keep real product, exhibition, founder, and business-model visuals in their appropriate body-image roles. This cover rule does not replace the universal opening banner or body-image evidence requirements.
 
 ## 8. Review Checklist
 
@@ -440,6 +451,7 @@ Before publishing:
 - Does the article include a `资料口径` block when source uncertainty requires one?
 - Are all visuals readable on a phone?
 - Does the first visual show the unicorn's actual identity or product surface?
+- Is the official company logo the dominant title-cover visual, with its source recorded, original proportions/colors preserved, and both wide and square crops checked?
 - Are title-cover, opening-brand, business-network, and competitor visuals doing distinct jobs?
 - Are cover/share images and body images counted and validated separately?
 - Are the visuals tailored to this company's business attributes rather than copied from a previous case?
