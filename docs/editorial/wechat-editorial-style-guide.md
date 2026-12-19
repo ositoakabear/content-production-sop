@@ -60,7 +60,7 @@ Every finished article must keep the ending modules in this order:
 2. The `关注「势差」` conversion copy
 3. The platform-native official-account profile card
 4. Optional book or product recommendation cards when the article has an approved commerce plan
-5. Reference material, source notes, data-caliber notes, and external links
+5. References, each with the source title followed by its full plain-text URL on the next line. Keep notes separate. Follow [the general writing standard, section 9](wechat-general-writing-skill.md#9-公众号参考资料的标题和完整网址).
 
 Placement rules:
 

@@ -56,7 +56,7 @@ Recommended structure:
 8. `PART 05`: competitor comparison as vertical cards, not a wide table.
 9. `PART 06`: risks, target audience, and market judgment.
 10. `REVIEW`: personal observer commentary.
-11. `LINKS`: source navigation and crowdfunding risk reminder.
+11. `LINKS`: list each source title and full plain-text URL on separate lines per [the general WeChat standard, section 9](../../docs/editorial/wechat-general-writing-skill.md#9-公众号参考资料的标题和完整网址). Keep the crowdfunding risk reminder separate from the references.
 
 ## 5. Writing Rules
 
