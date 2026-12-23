@@ -119,14 +119,12 @@ Include:
 - What the company is in one sentence
 - Country or regional identity
 - Product surface, such as app, card, POS terminal, delivery network, marketplace, or banking license
-- Name origin when it is publicly available and sourceable
-- Why the name or brand tone fits the market problem
 
-Use name origin sparingly:
+**Why the company chose its name**
 
-- Include it when it helps readers remember the company.
-- Do not invent etymology. If the source is weak, omit it or write "the company has described the name as..."
-- Keep the explanation simple and readable, not dictionary-like.
+- For every report, research why the founders chose the company or brand name readers know today. Look first for the company's own account, founder interviews, or credible reporting that attributes the explanation to the team.
+- When a reliable source explains the choice, include a short paragraph in the company or founding team introduction. Tell readers what inspired the name and, when documented, how it relates to the founders' story, the original product, or the problem they set out to solve. Cite the source in the end references.
+- If the rationale cannot be verified, omit the passage. A literal translation, a dictionary definition, or a resemblance to another word does not establish the founders' intent.
 
 ### Founder Team
 
@@ -284,8 +282,8 @@ Title rules:
 Recommended WeChat structure:
 
 1. Opening judgment: why this company is worth reading now
-2. Company identity: what it is, where it operates, and name origin when useful
-3. Founder team: why this team fits this specific market problem
+2. Company identity: what it is and where it operates
+3. Founder team: why this team fits this specific market problem. Include the verified naming story once, here or in the company introduction.
 4. Financing event or financial milestone: what changed and why it matters
 5. Key investor background and investment logic: who is buying what thesis
 6. Revenue pillars: where money comes from and which layer drives margin
@@ -428,7 +426,7 @@ Before publishing:
 - Has the draft been compressed against a target word-count range based on comparable public-account posts?
 - Does the opening state the core judgment quickly?
 - Does the article explain what the company is before getting too abstract?
-- Does it include the name origin when the origin is useful and sourceable?
+- Did you research why the company chose its name? If verified, does the company or founding team introduction explain the choice and do the references include the source?
 - Has the final title been calibrated against the article's real thesis and source support?
 - Are unsupported private-company claims softened or removed?
 - If the company is private and data is fragmented, does the article clearly separate what can be confirmed from what cannot?
